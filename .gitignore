@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+ENV/
+
+# Environment & secrets
+.env
+.env.*
+*.env
+keys/
+certs/
+*.pem
+*.key
+
+# Databases & runtime artefacts
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+server.log
+*.log
+
+# Upload & evaluation artefacts
+uploads/
+evaluation_results/
+
+# Test artefacts
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
